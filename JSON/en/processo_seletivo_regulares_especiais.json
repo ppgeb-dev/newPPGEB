@@ -640,5 +640,24 @@
         "texto": "Recommendation letter template for applicants to the selection process"
       }
     ]
+  },
+  "2027-1": {
+    "regulares": [
+      {
+        "arquivo": "edital_regulares_2027_01.pdf",
+        "titulo": "Selection Process Call for Applications",
+        "texto": "Official document with all the information about the selection process for Regular Students - 1st semester of 2027"
+      },
+      {
+        "arquivo": "anexos_edital_2026-01.pdf",
+        "titulo": "Call for Applications Annexes",
+        "texto": "Annex to the call for applications for Regular Students"
+      },
+      {
+        "arquivo": "carta_recomendacao_ICT.doc",
+        "titulo": "Recommendation Letter (ICT)",
+        "texto": "Recommendation letter template for applicants to the selection process"
+      }
+    ]
   }
 }

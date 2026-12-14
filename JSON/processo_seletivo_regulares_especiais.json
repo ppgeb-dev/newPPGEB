@@ -644,5 +644,24 @@
         "texto": "Lista dos candidatos inscritos e situação de habilitação no processo seletivo de vagas remanescentes"
       }
     ]
+  },
+  "2027-1": {
+    "regulares": [
+      {
+        "arquivo": "edital_regulares_2027_01.pdf",
+        "titulo": "Edital do Processo Seletivo",
+        "texto": "Documento oficial com todas as informações sobre o processo seletivo para Alunos Regulares - 1º semestre de 2027"
+      },
+      {
+        "arquivo": "anexos_edital_2026-01.pdf",
+        "titulo": "Anexos do Edital",
+        "texto": "Anexo ao edital para Alunos Regulares"
+      },
+      {
+        "arquivo": "carta_recomendacao_ICT.doc",
+        "titulo": "Carta de Recomendação (ICT)",
+        "texto": "Modelo de carta de recomendação para candidatos ao processo seletivo"
+      }
+    ]
   }
 }
