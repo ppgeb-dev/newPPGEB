@@ -1,4 +1,81 @@
 {
+  "2027-1": {
+    "titulo": "Disciplinas oferecidas no Primeiro semestre de 2027",
+    "disciplinas": [
+      {
+        "nome": "Análise e Processamento de Imagens Biomédicas",
+        "docente": "Prof. Dr. Matheus Cardoso Moraes",
+        "unidade": "Unidade Parque Tecnológico — UNIFESP-SJC",
+        "local": "Laboratório de informática (junto com a graduação)",
+        "horario": "Quartas e Quintas-feiras, 15h30–17h30",
+        "creditos": "4",
+        "ementa_link": "docs/ementas/ementas2022.pdf"
+      },
+      {
+        "nome": "Bioestatística",
+        "docente": "Prof. Dr. Matheus Cardoso Moraes",
+        "unidade": "Unidade Parque Tecnológico — UNIFESP-SJC",
+        "local": "Sala de aula (junto com o PIT)",
+        "horario": "Quintas-feiras, 19h–23h",
+        "creditos": "4",
+        "ementa_link": "docs/ementas/ementas2022.pdf"
+      },
+      {
+        "nome": "Tópicos Avançados em Bioengenharia",
+        "docente": "Prof. Dr. Fabio Aoki",
+        "unidade": "Unidade Parque Tecnológico — UNIFESP-SJC",
+        "local": "Sala de aula (formato híbrido)",
+        "horario": "Segundas e Quartas-feiras, 21h–23h",
+        "creditos": "4",
+        "ementa_link": "docs/ementas/ementas2022.pdf"
+      },
+      {
+        "nome": "Aplicações de IA Generativa em Pesquisa Científica e Tecnológica",
+        "docente": "Prof. Dr. Henrique Mohallem Paiva",
+        "unidade": "Unidade Parque Tecnológico — UNIFESP-SJC",
+        "local": "Sala 210 (alunos usam celular, tablet ou laptop)",
+        "horario": "Segundas e Sextas-feiras, 8h–10h",
+        "creditos": "4",
+        "ementa_link": "docs/ementas/ementas2022.pdf"
+      },
+      {
+        "nome": "Introdução ao Processamento de Sinais Biomédicos",
+        "docente": "Profa. Dra. Karina Rabello Casali",
+        "unidade": "Unidade Talim — UNIFESP-SJC",
+        "local": "Prédio 2, Lab 109",
+        "horario": "Terças-feiras, 8h–12h",
+        "creditos": "4",
+        "ementa_link": "docs/ementas/ementas2022.pdf"
+      },
+      {
+        "nome": "Tópicos em Biossensores",
+        "docente": "Prof. Dr. Nirton Cristi Silva Vieira",
+        "unidade": "Unidade Talim — UNIFESP-SJC",
+        "local": "Sala de aula/laboratório de pesquisa (nome da disciplina a confirmar)",
+        "horario": "Terças-feiras, 19h–23h",
+        "creditos": "4",
+        "ementa_link": "docs/ementas/ementas2022.pdf"
+      },
+      {
+        "nome": "Transdução de Grandezas Biomédicas",
+        "docente": "Prof. Dr. Roberson Saraiva Poli",
+        "unidade": "Unidade Talim — UNIFESP-SJC",
+        "local": "A confirmar",
+        "horario": "Segundas-feiras, 19h–23h",
+        "creditos": "4",
+        "ementa_link": "docs/ementas/ementas2022.pdf"
+      },
+      {
+        "nome": "Fisiologia para Engenharia Biomédica",
+        "docente": "Prof. Dr. Vinicius Guzzoni",
+        "unidade": "Unidade Talim — UNIFESP-SJC",
+        "local": "A confirmar",
+        "horario": "Quintas-feiras, 19h30–23h30",
+        "creditos": "4",
+        "ementa_link": "docs/ementas/ementas2022.pdf"
+      }
+    ]
+  },
   "2026-2": {
     "titulo": "Disciplinas oferecidas no Segundo semestre de 2026",
     "disciplinas": [
